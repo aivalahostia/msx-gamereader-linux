@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=MSX Game Reader
+Comment=Bolca cartutxos MSX amb el lector USB ASCII/Sunrise
+Exec=msxdump-gui
+Icon=drive-removable-media
+Terminal=false
+Categories=Utility;

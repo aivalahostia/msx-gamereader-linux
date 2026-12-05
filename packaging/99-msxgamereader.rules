@@ -1,0 +1,2 @@
+# ASCII (AC01) and Sunrise (AC02) MSX Game Reader: allow non-root access via libusb
+SUBSYSTEM=="usb", ATTR{idVendor}=="1125", ATTR{idProduct}=="ac0[12]", MODE="0660", GROUP="plugdev", TAG+="uaccess"
